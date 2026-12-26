@@ -88,6 +88,8 @@ h1{text-transform:uppercase;color:var(--yellow)}
 .rack{display:grid;grid-template-columns:repeat(3,1fr);gap:3rem clamp(1.5rem,4vw,4rem)}
 .rack h3{font-size:1.8rem;color:var(--cyan);margin-bottom:1rem}
 .rack li{font:600 clamp(1.3rem,1.8vw,1.6rem)/1.15 var(--display);padding:.85rem 0;border-top:1px solid var(--line);transition:color .15s,transform .15s}
+.wide{grid-column:1/-1}
+.wide ul{display:grid;grid-template-columns:repeat(3,1fr);column-gap:clamp(1.5rem,4vw,4rem)}
 .rack li:hover{color:var(--yellow);transform:translateX(.6rem)}
 
 /* education */
@@ -137,6 +139,7 @@ h1{text-transform:uppercase;color:var(--yellow)}
   .bar{gap:1rem}
   .bar nav{display:none}
   .log,.rack,.schools,.intro,.foot-top{grid-template-columns:1fr}
+  .wide ul{grid-template-columns:1fr}
   .js .tabs{grid-template-columns:1fr 1fr}
   .tabs button{padding:.9rem}
   .tabs b{font-size:1.2rem}
