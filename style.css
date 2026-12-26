@@ -54,6 +54,8 @@ h1{text-transform:uppercase;color:var(--yellow)}
 .profile :focus-visible,.contact a:focus-visible{outline-color:var(--night)}
 .lead{font:700 clamp(1.7rem,3.6vw,3.1rem)/1.08 var(--display);max-width:24ch;text-wrap:balance}
 .intro{display:grid;grid-template-columns:1.15fr 1fr;gap:clamp(2rem,5vw,5rem);align-items:center;margin-bottom:4rem}
+.role{font-size:clamp(2.6rem,5.6vw,5rem);line-height:.95;max-width:12ch}
+.nb{white-space:nowrap}
 .profile-body{display:grid;gap:1.25rem;margin-top:2rem;max-width:38rem;font-weight:500}
 .photo{position:relative;--cut:polygon(0 0,100% 0,100% 88%,88% 100%,0 100%);isolation:isolate}
 .photo::before,.photo::after{content:"";position:absolute;inset:0;z-index:-1;clip-path:var(--cut)}
@@ -64,6 +66,14 @@ h1{text-transform:uppercase;color:var(--yellow)}
 .facts div{display:flex;flex-direction:column-reverse;justify-content:flex-end;padding:1.5rem 1.5rem 0 0}
 .facts dd{font:700 clamp(4rem,9vw,8rem)/.85 var(--display)}
 .facts dt{max-width:18rem;margin-top:.75rem;font-weight:500;line-height:1.4}
+
+/* work */
+.work .wrap{padding-bottom:0}
+.reel{display:grid;grid-template-columns:repeat(4,1fr);gap:clamp(.9rem,2vw,1.75rem)}
+.frame{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:1rem;width:100%;aspect-ratio:9/16;object-fit:cover;color:var(--muted);background:repeating-linear-gradient(0deg,#1d1926 0 2px,var(--panel) 2px 6px);clip-path:polygon(0 0,100% 0,100% 92%,86% 100%,0 100%)}
+.frame svg{width:3.5rem;fill:var(--yellow)}
+.clip h3{margin-top:1rem;font-size:1.5rem}
+.fx-on .clip:hover .frame{animation:jolt .22s steps(2)}
 
 /* experience */
 .log{display:grid;grid-template-columns:minmax(15rem,1fr) 2.4fr;gap:clamp(1.5rem,4vw,4rem);align-items:start}
@@ -149,6 +159,7 @@ h1{text-transform:uppercase;color:var(--yellow)}
   .bar nav{display:none}
   .log,.rack,.schools,.intro,.foot-top{grid-template-columns:1fr}
   .wide ul{grid-template-columns:1fr}
+  .reel{grid-template-columns:1fr 1fr}
   .kit{grid-template-columns:1fr 1fr;grid-auto-rows:minmax(6rem,auto)}
   .kit .main-tool{grid-row:auto;min-height:11rem}
   .kit .lms{grid-column:auto}
