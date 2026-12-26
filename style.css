@@ -33,8 +33,8 @@ h2{font-size:clamp(3rem,8vw,6.5rem);text-transform:uppercase;letter-spacing:-.02
 .hero::after{content:"";position:absolute;inset:0;pointer-events:none;background:repeating-linear-gradient(0deg,rgb(0 0 0/.2) 0 1px,transparent 1px 4px),linear-gradient(0deg,var(--night) 14%,transparent 50%)}
 .hero-in{position:relative;z-index:1;width:100%;padding:6rem var(--pad) clamp(2rem,5vh,4rem)}
 h1{text-transform:uppercase;color:var(--yellow)}
-.first{display:block;font-size:clamp(1.8rem,5vw,4.5rem);color:var(--text)}
-.glitch{position:relative;display:inline-block;font-size:clamp(4.6rem,min(22vw,46vh),24rem);line-height:.8;letter-spacing:-.035em;margin:.06em 0 .12em -.04em}
+.first{display:block;font-size:clamp(1.6rem,min(4vw,6.5vh),3.8rem);color:var(--text)}
+.glitch{position:relative;display:inline-block;font-size:clamp(3.6rem,min(19vw,25vh),16rem);line-height:.8;letter-spacing:-.035em;margin:.06em 0 .12em -.04em}
 .glitch::before,.glitch::after{content:attr(data-text);position:absolute;inset:0;opacity:0;pointer-events:none}
 .glitch::before{color:var(--cyan)}
 .glitch::after{color:var(--red)}
